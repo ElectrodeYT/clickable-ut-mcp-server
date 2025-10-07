@@ -1,0 +1,35 @@
+{
+  "name": "clickable-mcp-server",
+  "version": "0.2.0",
+  "description": "MCP server for Ubuntu Touch clickable utility with desktop application control (Wayland & X11)",
+  "type": "module",
+  "main": "build/index.js",
+  "bin": {
+    "clickable-mcp-server": "./build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "dev": "npm run build && node build/index.js",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "clickable",
+    "ubuntu-touch",
+    "development"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

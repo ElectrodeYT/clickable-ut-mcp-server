@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "clickable": {
+      "command": "node",
+      "args": [
+        "/home/alexander/projects/clickable-ut-mcp-server/build/index.js"
+      ]
+    }
+  }
+}
